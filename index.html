@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KaziConnect Growth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#home">KaziConnect <span>GROWTH</span></a>
+    <nav>
+  <a href="#home">Home</a>
+  <a href="#skills">Skills Hub</a>
+  <a href="#opportunities">Opportunities</a>
+  <a href="#career">Career & Mentorship</a>
+  <a href="#about">About</a>
+</nav>
+  </header>
+
+  <main>
+    <div class="hero" id="home">
+      <!-- K emblem: inline SVG, so it has no image background and needs no extra logo file. -->
+      <img src="images/kc.png" alt="KaziConnect Logo" class="logo-mark" />
+
+      <div>
+        <div class="eyebrow">LEARN SKILLS. DISCOVER OPPORTUNITIES. BUILD YOUR FUTURE.</div>
+        <h1>Your skills can take <span>you further.</span></h1>
+        <p>Find free learning resources, build practical skills and explore opportunities in Kenya and beyond — all in one place.</p>
+        <div class="buttons">
+          <a class="button" href="#skills">Explore Skills Hub</a>
+          <a class="button secondary" href="#opportunities">Find opportunities</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="container" id="skills">
+      <div class="section-heading">
+        <div class="eyebrow">START WITH YOUR SKILLS</div>
+        <h2>Skills Hub</h2>
+        <p class="intro">Learn at your own pace with free or openly accessible resources.</p>
+      </div>
+      <div class="filters">
+        <button class="active" onclick="showSkills('all', this)">All skills</button>
+        <button onclick="showSkills('hard', this)">Hard skills</button>
+        <button onclick="showSkills('soft', this)">Soft skills</button>
+      </div>
+      <div class="cards" id="skillCards">
+        <article class="card resource" data-kind="hard">
+          <span class="tag">Hard skills</span><div class="symbol">⌘</div>
+          <h3>Digital literacy and computers</h3>
+          <p>Learn computer basics, email, office tools and everyday digital skills.</p>
+          <a href="https://edu.gcfglobal.org/en/" target="_blank" rel="noopener">Learn with GCFGlobal ↗</a>
+        </article>
+        <article class="card resource" data-kind="hard">
+          <span class="tag">Hard skills</span><div class="symbol">&lt;/&gt;</div>
+          <h3>Coding and web development</h3>
+          <p>Practise coding with beginner-friendly lessons and projects.</p>
+          <a href="https://www.freecodecamp.org/learn/" target="_blank" rel="noopener">Learn with freeCodeCamp ↗</a>
+        </article>
+        <article class="card resource" data-kind="hard">
+          <span class="tag">Hard skills</span><div class="symbol">✎</div>
+          <h3>Graphic design</h3>
+          <p>Explore design basics and learn how to create posters, presentations and graphics.</p>
+          <a href="https://www.canva.com/design-school/" target="_blank" rel="noopener">Visit Canva Design School ↗</a>
+        </article>
+        <article class="card resource" data-kind="hard">
+          <span class="tag">Hard skills</span><div class="symbol">↗</div>
+          <h3>Digital marketing</h3>
+          <p>Build knowledge of online marketing and digital tools.</p>
+          <a href="https://skillshop.withgoogle.com/" target="_blank" rel="noopener">Learn with Google Skillshop ↗</a>
+        </article>
+        <article class="card resource" data-kind="soft">
+          <span class="tag soft">Soft skills</span><div class="symbol">◎</div>
+          <h3>Communication skills</h3>
+          <p>Improve listening, speaking and communication in the workplace.</p>
+          <a href="https://www.open.edu/openlearn/" target="_blank" rel="noopener">Explore OpenLearn ↗</a>
+        </article>
+        <article class="card resource" data-kind="soft">
+          <span class="tag soft">Soft skills</span><div class="symbol">♧</div>
+          <h3>Leadership and teamwork</h3>
+          <p>Develop collaboration, leadership and problem-solving skills.</p>
+          <a href="https://www.open.edu/openlearn/" target="_blank" rel="noopener">Explore free courses ↗</a>
+        </article>
+      </div>
+      <div class="note">Some resources need an internet connection or an account. Check each provider for course language, certificates and any paid features.</div>
+    </section>
+
+    <section class="container" id="opportunities">
+      <div class="section-heading">
+        <div class="eyebrow">YOUR NEXT STEP</div>
+        <h2>Opportunities</h2>
+        <p class="intro">Explore job boards and official refugee-support information. Vacancies are published and updated by the external providers.</p>
+      </div>
+      <div class="cards">
+        <article class="card job">
+          <span class="tag">Jobs in Kenya</span><h3>BrighterMonday Kenya</h3>
+          <p>Search vacancies, internships and entry-level roles across Kenya.</p>
+          <a href="https://www.brightermonday.co.ke/jobs" target="_blank" rel="noopener">Browse jobs ↗</a>
+        </article>
+        <article class="card job">
+          <span class="tag">Jobs and career support</span><h3>Fuzu Kenya</h3>
+          <p>Explore jobs, career guidance and learning opportunities.</p>
+          <a href="https://www.fuzu.com/kenya" target="_blank" rel="noopener">Explore Fuzu ↗</a>
+        </article>
+        <article class="card job">
+          <span class="tag">Job listings</span><h3>JobsToApply</h3>
+          <p>Browse additional job advertisements and check each listing with the original employer.</p>
+          <a href="https://jobstoapply.com/" target="_blank" rel="noopener">Visit JobsToApply ↗</a>
+        </article>
+        <article class="card job">
+          <span class="tag">Refugee pathways</span><h3>UNHCR Kenya — Kakuma</h3>
+          <p>Find official information about livelihoods, education and complementary pathways.</p>
+          <a href="https://help.unhcr.org/kenya/kakuma/" target="_blank" rel="noopener">Visit UNHCR information ↗</a>
+        </article>
+        <article class="card job">
+          <span class="tag">Livelihoods</span><h3>UNHCR Kenya</h3>
+          <p>Learn about livelihoods, economic inclusion and skills programmes.</p>
+          <a href="https://www.unhcr.org/ke/what-we-do/livelihoods-and-economic-inclusion" target="_blank" rel="noopener">Explore programmes ↗</a>
+        </article>
+        <article class="card job">
+          <span class="tag">Remote work</span><h3>Remote opportunities</h3>
+          <p>Use job-board filters to find remote roles and carefully check location and eligibility requirements.</p>
+          <a href="https://www.fuzu.com/kenya" target="_blank" rel="noopener">Search on Fuzu ↗</a>
+        </article>
+      </div>
+      <div class="note"><strong>Stay safe when applying:</strong> Check the employer, closing date, eligibility and work authorization requirements. Never pay someone who promises to guarantee you a job. Refugee eligibility is not automatically available for every vacancy.</div>
+    </section>
+
+<section class="container" id="career">
+
+  <div class="section-heading">
+    <div class="eyebrow">PREPARE FOR YOUR FUTURE</div>
+    <h2>Career & Mentorship</h2>
+    <p class="intro">
+      Prepare yourself for employment. Learn how to create a professional CV,
+      build a portfolio, develop your LinkedIn profile and present your skills
+      with confidence.
+    </p>
+  </div>
+
+  <!-- CV TEMPLATES -->
+  <h3 class="career-heading">1. CV & Resume Templates</h3>
+  <p class="intro">Choose a free template and customise it with your education,
+    experience and skills.</p>
+
+  <div class="cards">
+
+    <article class="card career-card">
+      <span class="tag">Free CV templates</span>
+      <div class="symbol">📄</div>
+      <h3>Canva CV Templates</h3>
+      <p>Explore professional CV designs. Choose a free template and edit it
+        with your own information.</p>
+      <a href="https://www.canva.com/resumes/templates/"
+         target="_blank" rel="noopener">Explore Canva templates ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">Free resume templates</span>
+      <div class="symbol">📝</div>
+      <h3>Google Docs Templates</h3>
+      <p>Create a simple professional resume using Google Docs templates.</p>
+      <a href="https://docs.google.com/document/"
+         target="_blank" rel="noopener">Open Google Docs ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">CV building</span>
+      <div class="symbol">✍</div>
+      <h3>Europass CV</h3>
+      <p>Create a structured CV and organise your education, skills and work
+        experience.</p>
+      <a href="https://europa.eu/europass/en/create-europass-cv"
+         target="_blank" rel="noopener">Create your CV ↗</a>
+    </article>
+
+  </div>
+
+
+  <!-- PORTFOLIO TEMPLATES -->
+  <h3 class="career-heading">2. Portfolio Templates</h3>
+  <p class="intro">Showcase your projects, skills, designs and achievements
+    through a digital portfolio.</p>
+
+  <div class="cards">
+
+    <article class="card career-card">
+      <span class="tag">Portfolio design</span>
+      <div class="symbol">🎨</div>
+      <h3>Canva Portfolio Templates</h3>
+      <p>Design a beautiful portfolio to present your creative work,
+        projects and achievements.</p>
+      <a href="https://www.canva.com/portfolios/templates/"
+         target="_blank" rel="noopener">Explore portfolio templates ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">Free website</span>
+      <div class="symbol">🌐</div>
+      <h3>Google Sites</h3>
+      <p>Build a simple personal website where employers can see your
+        work and professional background.</p>
+      <a href="https://sites.google.com/"
+         target="_blank" rel="noopener">Create a portfolio website ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">Developer portfolio</span>
+      <div class="symbol">💻</div>
+      <h3>GitHub Pages</h3>
+      <p>Build and publish a free online portfolio to showcase coding
+        projects and technical skills.</p>
+      <a href="https://pages.github.com/"
+         target="_blank" rel="noopener">Explore GitHub Pages ↗</a>
+    </article>
+
+  </div>
+
+
+  <!-- LINKEDIN TUTORIALS -->
+  <h3 class="career-heading">3. How to Create a LinkedIn Profile</h3>
+  <p class="intro">Learn how to create a professional online identity
+    and connect with employers and professionals.</p>
+
+  <div class="cards">
+
+    <article class="card career-card">
+      <span class="tag">Beginner tutorial</span>
+      <div class="symbol">▶</div>
+      <h3>Creating a LinkedIn Account</h3>
+      <p>Learn how to open an account, add your details and set up
+        your professional profile.</p>
+      <a href="https://www.youtube.com/results?search_query=how+to+create+a+LinkedIn+account+for+beginners"
+         target="_blank" rel="noopener">Watch YouTube tutorials ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">Profile improvement</span>
+      <div class="symbol">👤</div>
+      <h3>Building a Professional Profile</h3>
+      <p>Learn how to write your headline, add your education,
+        describe your skills and upload a professional profile photo.</p>
+      <a href="https://www.youtube.com/results?search_query=how+to+build+a+professional+LinkedIn+profile"
+         target="_blank" rel="noopener">Watch YouTube tutorials ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">Career development</span>
+      <div class="symbol">🤝</div>
+      <h3>Networking on LinkedIn</h3>
+      <p>Learn how to connect with professionals, follow organisations
+        and discover career opportunities.</p>
+      <a href="https://www.youtube.com/results?search_query=how+to+network+and+find+jobs+on+LinkedIn"
+         target="_blank" rel="noopener">Watch YouTube tutorials ↗</a>
+    </article>
+
+  </div>
+
+
+  <!-- CV AND RESUME TUTORIALS -->
+  <h3 class="career-heading">4. CV Writing & Resume Tutorials</h3>
+  <p class="intro">Learn how to write, update and customise your CV
+    when applying for different opportunities.</p>
+
+  <div class="cards">
+
+    <article class="card career-card">
+      <span class="tag">CV basics</span>
+      <div class="symbol">📚</div>
+      <h3>How to Write a CV from Scratch</h3>
+      <p>Understand the sections of a CV and learn how to present
+        your education, experience and skills.</p>
+      <a href="https://www.youtube.com/results?search_query=how+to+write+a+professional+CV+for+beginners"
+         target="_blank" rel="noopener">Watch YouTube tutorials ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">CV improvement</span>
+      <div class="symbol">🔄</div>
+      <h3>How to Update Your CV</h3>
+      <p>Learn how to add new experiences, achievements, certificates
+        and skills to your existing CV.</p>
+      <a href="https://www.youtube.com/results?search_query=how+to+update+your+CV+and+resume"
+         target="_blank" rel="noopener">Watch YouTube tutorials ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">Job applications</span>
+      <div class="symbol">🎯</div>
+      <h3>Tailoring Your CV for a Job</h3>
+      <p>Learn how to adjust your CV to match the requirements
+        of different job advertisements.</p>
+      <a href="https://www.youtube.com/results?search_query=how+to+tailor+your+CV+to+a+job+description"
+         target="_blank" rel="noopener">Watch YouTube tutorials ↗</a>
+    </article>
+
+    <article class="card career-card">
+      <span class="tag">Interview preparation</span>
+      <div class="symbol">💬</div>
+      <h3>Preparing for Job Interviews</h3>
+      <p>Learn how to introduce yourself, answer common interview
+        questions and communicate confidently.</p>
+      <a href="https://www.youtube.com/results?search_query=job+interview+preparation+for+beginners"
+         target="_blank" rel="noopener">Watch YouTube tutorials ↗</a>
+    </article>
+
+  </div>
+
+  <div class="note">
+    <strong>Career tip:</strong>
+    Always customise your CV for the position you are applying for.
+    Use honest information and highlight relevant skills, projects,
+    education and experience. You do not need formal employment
+    experience to create a strong CV.
+  </div>
+
+</section>
+
+   
+<section class="container" id="about">
+
+  <!-- ABOUT INTRODUCTION -->
+  <div class="about-hero">
+    <h2>About KaziConnect</h2>
+    <p>
+      KaziConnect is a free place where young people in Kakuma
+      and nearby communities can learn skills first, then find
+      jobs, scholarships and training.
+    </p>
+  </div>
+
+  <!-- THE PROBLEM -->
+  <div class="about-problem">
+    <div class="about-heading">
+      <p class="about-label">The problem we are solving</p>
+      <h3>
+        Finishing school is not the end of the road,
+        but finding the next step is hard.
+      </h3>
+    </div>
+
+    <div class="about-description">
+      <p>
+        Every year, young people in Kakuma and the communities around
+        it complete their studies full of ambition. They want to work,
+        to keep learning and to build a future for themselves and their
+        families. But when school ends, many of them are left asking
+        the same questions: Where do I find a job? Is there a scholarship
+        I can apply for? How do I learn a skill that employers actually want?
+      </p>
+
+      <p>
+        The answers exist, but they are hard to reach. Job notices,
+        scholarship calls and free courses are spread across many
+        websites, noticeboards and social media pages. Some are out of
+        date, some are hard to understand, and some are not meant for
+        people in their situation. Without one trusted place to look,
+        a young person can spend weeks searching and still miss an
+        opportunity, or miss a deadline by a few days.
+      </p>
+
+      <p>
+        KaziConnect was created to change that. We bring jobs,
+        scholarships and free skills training together in one simple,
+        free platform, and we keep it current so that people can trust
+        what they see.
+      </p>
+    </div>
+  </div>
+
+  <!-- WHY IT MATTERS -->
+  <div class="about-section-block">
+    <div class="about-section-title">
+      <h2>Why it matters</h2>
+    </div>
+
+    <div class="about-cards">
+      <div class="about-card">
+        <h3>Information is scattered</h3>
+        <p>
+          Opportunities are posted in many different places.
+          Finding them takes time, data and know-how that not
+          everyone has.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h3>Skills come before jobs</h3>
+        <p>
+          Many opportunities ask for digital, communication or
+          technical skills. Without a way to learn them for free,
+          young people are shut out before they apply.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h3>Trust and clarity</h3>
+        <p>
+          Out-of-date or unclear notices waste people's effort.
+          Clear details, honest deadlines and an application link
+          save it.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h3>Access for everyone</h3>
+        <p>
+          A simple, mobile-friendly site that needs no account
+          means anyone with a phone can browse, learn and apply.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHAT WE DO -->
+  <div class="about-section-block">
+    <div class="about-section-title">
+      <h2>What we do</h2>
+    </div>
+
+    <div class="about-cards">
+      <div class="about-card">
+        <h3>Build skills first</h3>
+        <p>
+          Free hard-skill and soft-skill resources: videos, apps,
+          downloads and courses.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h3>Share real opportunities</h3>
+        <p>
+          Jobs, scholarships and training, with deadlines and
+          clear application steps.
+        </p>
+      </div>
+
+      <div class="about-card">
+        <h3>Keep it free and simple</h3>
+        <p>
+          Easy to read on a phone, with no account needed to browse.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT US -->
+  <div class="about-contact">
+    <div class="about-contact-info">
+      <p class="about-label">GET IN TOUCH</p>
+      <h2>Contact us</h2>
+      <p>
+        Questions, or an opportunity to share? Get in touch.
+      </p>
+
+      <a href="mailto:info@kaziconnect.com" class="about-email">
+        ✉ info@kaziconnect.com
+      </a>
+    </div>
+
+    <div class="about-contact-brand">
+      <h3>KaziConnect</h3>
+      <p>
+        Free opportunities for Kakuma and surrounding communities.
+      </p>
+      <p>
+        Follow us on LinkedIn: <strong>KaziConnect</strong>
+      </p>
+      <p>
+        Contact: info@kaziconnect.com
+      </p>
+      <div class="about-social">
+        Facebook · WhatsApp · LinkedIn: KaziConnect
+      </div>
+    </div>
+  </div>
+
+</section>
+
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

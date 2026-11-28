@@ -1,0 +1,568 @@
+:root {
+      --green: #07563f;
+      --dark-green: #063b2d;
+      --gold: #f2a900;
+      --cream: #fbf8f1;
+      --white: #ffffff;
+      --text: #26352e;
+      --muted: #68756e;
+      --border: #e5e8e1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 6%;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { color: var(--green); font-size: 20px; font-weight: 800; text-decoration: none; }
+    .brand span { display: block; color: #a87500; font-size: 9px; letter-spacing: 3px; }
+    nav { display: flex; gap: 26px; }
+    nav a { color: var(--text); font-size: 14px; font-weight: 700; text-decoration: none; }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      min-height: 440px;
+      padding: 55px 7%;
+      display: grid;
+      grid-template-columns: minmax(220px, .8fr) 1.5fr;
+      align-items: center;
+      gap: 35px;
+      background: linear-gradient(110deg, #f3f0e5, var(--cream));
+    }
+    .logo-mark { width: 100%; max-width: 360px; justify-self: center; }
+    .eyebrow { color: #9a6b00; font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+    h1 { margin: 12px 0; color: var(--dark-green); font-size: clamp(38px, 5vw, 62px); line-height: 1.08; }
+    h1 span { color: var(--gold); }
+    .hero p { max-width: 620px; color: var(--muted); font-size: 18px; }
+    .buttons { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+    .button { display: inline-block; padding: 12px 19px; border-radius: 7px; background: var(--gold); color: #201b10; font-size: 14px; font-weight: 800; text-decoration: none; }
+    .button.secondary { border: 1px solid var(--green); background: transparent; color: var(--green); }
+    .container { width: min(1100px, 90%); margin: auto; }
+    section { padding: 58px 0 10px; }
+    .section-heading { margin-bottom: 23px; }
+    h2 { margin: 5px 0; color: var(--dark-green); font-size: 30px; }
+    .intro { margin: 0; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { padding: 22px; border: 1px solid var(--border); border-radius: 12px; background: var(--white); }
+    .card h3 { margin: 8px 0; color: var(--green); font-size: 19px; }
+    .card p { margin: 0 0 15px; color: var(--muted); font-size: 14px; }
+    .card a { color: var(--green); font-size: 13px; font-weight: 800; }
+    .symbol { color: var(--gold); font-size: 27px; }
+    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
+    .filters button { padding: 9px 15px; border: 1px solid #cbd5cd; border-radius: 7px; background: white; color: var(--green); font-weight: 700; cursor: pointer; }
+    .filters button.active { background: var(--green); color: white; border-color: var(--green); }
+    .resource { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+    .tag { display: inline-block; padding: 4px 9px; border-radius: 20px; background: #e8f2ec; color: var(--green); font-size: 10px; font-weight: 800; text-transform: uppercase; }
+    .tag.soft { background: #fff1d1; color: #805d00; }
+    .resource a, .job a { margin-top: auto; }
+    .note { margin-top: 22px; padding: 15px; border: 1px solid #efdfb6; border-radius: 9px; background: #fff8e8; color: #65542e; font-size: 13px; }
+    .about { margin-top: 50px; padding: 30px; border-radius: 13px; background: #e8f1eb; }
+    footer { margin-top: 60px; padding: 32px 6%; background: var(--dark-green); color: white; }
+    footer p { margin: 4px 0; color: #d3e1d8; font-size: 13px; }
+    footer a { color: white; }
+    @media (max-width: 720px) {
+      header { align-items: flex-start; gap: 12px; flex-direction: column; }
+      nav { width: 100%; gap: 15px; flex-wrap: wrap; }
+      nav a { font-size: 12px; }
+      .hero { grid-template-columns: 1fr; text-align: center; padding: 38px 6%; }
+      .logo-mark { max-width: 210px; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .buttons { justify-content: center; }
+      .cards { grid-template-columns: 1fr; }
+      h2 { font-size: 25px; }
+
+/* CAREER AND MENTORSHIP SECTION */
+
+.career-heading {
+  font-size: 19px;
+  color: #07563f;
+  margin-top: 35px;
+  margin-bottom: 10px;
+}
+
+.career-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.career-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.career-card .symbol {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.career-card .tag {
+  display: inline-block;
+  background: #e6f2eb;
+  color: #07563f;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.career-card h3 {
+  color: #07563f;
+  margin-bottom: 10px;
+}
+
+.career-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.career-card a {
+  display: inline-block;
+  color: #07563f;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.career-card a:hover {
+  color: #f2a900;
+}
+
+#career .note {
+  margin-top: 30px;
+  padding: 18px;
+  background: #fff8e5;
+  border-left: 4px solid #f2a900;
+  border-radius: 5px;
+  line-height: 1.7;
+}
+/* =================================
+   KAZICONNECT ABOUT SECTION
+================================= */
+
+#about {
+  background-color: #f7f6f2; /* Warm off-white background from screenshot */
+  padding: 60px 20px 70px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Container to keep content neatly aligned */
+#about > div,
+.about-hero,
+.about-problem,
+.about-section-block {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ABOUT INTRODUCTION */
+
+.about-hero {
+  margin-bottom: 45px;
+  text-align: left; /* Left-aligned as shown in image */
+}
+
+.about-hero h2 {
+  color: #164234;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.about-hero > p:last-child {
+  color: #525c58;
+  font-size: 17px;
+  line-height: 1.6;
+  max-width: 720px;
+}
+
+/* THE PROBLEM */
+
+.about-problem {
+  background: #e5eee8; /* Soft sage green card */
+  padding: 36px 40px;
+  border-radius: 16px;
+  margin-bottom: 55px;
+}
+
+.about-label {
+  color: #586660;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-transform: none; /* Matches "The problem we are solving" */
+  margin-bottom: 8px;
+}
+
+.about-heading {
+  max-width: 780px;
+  margin-bottom: 20px;
+}
+
+.about-heading h2,
+.about-heading h3 {
+  color: #181c1a; /* Dark charcoal bold title */
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 16px;
+}
+
+.about-description p {
+  color: #3f4a45;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.about-description p:last-child {
+  margin-bottom: 0;
+}
+
+/* SECTION HEADINGS ("Why it matters", "What we do") */
+
+.about-section-block {
+  margin-bottom: 55px;
+}
+
+.about-section-title {
+  text-align: left; /* Left-aligned section titles */
+  margin-bottom: 20px;
+}
+
+.about-section-title h2 {
+  color: #181c1a;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.about-section-title > p:last-child {
+  color: #5c6662;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ABOUT CARDS (3-Column Grid) */
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  gap: 20px;
+}
+
+.about-card {
+  background: #ffffff;
+  padding: 24px 26px;
+  border: none; /* Clean borderless look */
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.about-card-icon {
+  display: none; /* Hidden to match the text-only card design in the image */
+}
+
+.about-card h3 {
+  color: #181c1a;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.about-card p {
+  color: #5c6662;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+
+@media (max-width: 900px) {
+  .about-cards {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+  }
+}
+
+@media (max-width: 600px) {
+  #about {
+    padding: 35px 16px 45px;
+  }
+
+  .about-hero h2 {
+    font-size: 28px;
+  }
+
+  .about-problem {
+    padding: 24px;
+  }
+
+  .about-heading h2,
+  .about-heading h3 {
+    font-size: 20px;
+  }
+
+  .about-cards {
+    grid-template-columns: 1fr; /* 1 column on phones */
+  }
+}
+/* =================================
+   KAZICONNECT ABOUT SECTION
+================================= */
+
+#about {
+  padding-top: 50px;
+  padding-bottom: 70px;
+}
+
+/* ABOUT INTRODUCTION */
+
+.about-hero {
+  max-width: 760px;
+  margin-bottom: 45px;
+  text-align: left;
+}
+
+.about-hero h2 {
+  color: #123c35;
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.about-hero > p:last-child {
+  color: #596b64;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* THE PROBLEM (Box format restored) */
+
+.about-problem {
+  background: #e6efe9;
+  padding: 40px 45px;
+  border-radius: 18px;
+  margin-bottom: 55px;
+}
+
+.about-problem .about-label {
+  color: #586a63;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  margin-bottom: 10px;
+}
+
+.about-heading {
+  max-width: 780px;
+  margin-bottom: 22px;
+}
+
+.about-heading h3 {
+  color: #18221e;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.about-description p {
+  color: #465750;
+  font-size: 15.5px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.about-description p:last-child {
+  margin-bottom: 0;
+}
+
+/* SECTION HEADINGS */
+
+.about-section-block {
+  margin-bottom: 55px;
+}
+
+.about-section-title {
+  text-align: left;
+  margin-bottom: 22px;
+}
+
+.about-section-title h2 {
+  color: #18221e;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+/* ABOUT CARDS (3-Column Box Format) */
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.about-card {
+  background: #ffffff;
+  padding: 26px 28px;
+  border: 1px solid #e3ebe6;
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.about-card h3 {
+  color: #18221e;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.about-card p {
+  color: #5c6b65;
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+/* CONTACT SECTION */
+
+.about-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  background: #123c35;
+  padding: 45px;
+  border-radius: 18px;
+}
+
+.about-contact .about-label {
+  color: #e49b36;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.about-contact-info h2 {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.about-contact-info > p:not(.about-label) {
+  color: #e0eae5;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.about-email {
+  display: inline-block;
+  color: #f2b34b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.about-email:hover {
+  text-decoration: underline;
+}
+
+.about-contact-brand {
+  border-left: 2px solid #e49b36;
+  padding-left: 30px;
+}
+
+.about-contact-brand h3 {
+  color: #ffffff;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.about-contact-brand p {
+  color: #e0eae5;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.about-contact-brand strong {
+  color: #f2b34b;
+}
+
+.about-social {
+  color: #f2b34b;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 18px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+  .about-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  #about {
+    padding-top: 35px;
+    padding-bottom: 45px;
+  }
+
+  .about-hero h2 {
+    font-size: 29px;
+  }
+
+  .about-problem {
+    padding: 25px;
+  }
+
+  .about-heading h3 {
+    font-size: 19px;
+  }
+
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about-contact {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+
+  .about-contact-brand {
+    border-left: none;
+    border-top: 2px solid #e49b36;
+    padding-left: 0;
+    padding-top: 22px;
+  }
+}
+.navbar-logo {
+  height: 44px;          /* Keeps the navbar sleek and aligned with Home, Skills Hub, etc. */
+  width: auto;           /* Preserves the original proportions of your logo */
+  display: block;
+  object-fit: contain;
+}
+
+    }
